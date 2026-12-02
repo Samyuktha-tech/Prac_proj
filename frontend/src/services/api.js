@@ -1,4 +1,4 @@
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://prac-proj-devf.onrender.com";
 
 // Common function for sending API requests
 const apiRequest = async (endpoint, options = {}) => {
